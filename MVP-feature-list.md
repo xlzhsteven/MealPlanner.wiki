@@ -1,4 +1,4 @@
-Welcome to the MealPlanner wiki!
+## Welcome to the MealPlanner wiki!
 
 - MVP (No BE requirement, everyone stores locally)
     - Ability to capture what's in the cabinet by user's input
